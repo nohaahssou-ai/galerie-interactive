@@ -1,8 +1,10 @@
 
 function upDate(previewPic) {
-    console.log("Mouse over an image");
-    console.log(previewPic.alt);
-    console.log(previewPic.src);
+
+    console.log("Mouse or keyboard event triggered");
+
+    console.log("Alt text: " + previewPic.alt);
+    console.log("Image source: " + previewPic.src);
 
     document.getElementById("image").innerHTML = previewPic.alt;
 
@@ -11,8 +13,22 @@ function upDate(previewPic) {
 }
 
 function undo() {
-    document.getElementById("image").style.backgroundImage = "url('')";
 
     document.getElementById("image").innerHTML =
         "Hover over an image below to display here";
+
+    document.getElementById("image").style.backgroundImage = "url('')";
+}
+
+function addTabFocus() {
+
+    console.log("Page loaded successfully");
+
+    var images = document.querySelectorAll(".gallery img");
+
+    for (var i = 0; i < images.length; i++) {
+
+        images[i].setAttribute("tabindex", "0");
+
+    }
 }

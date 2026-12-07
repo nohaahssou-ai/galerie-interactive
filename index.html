@@ -3,12 +3,17 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Interactive Photo Gallery</title>
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
-<body>
 
-    <h1>Interactive Photo Gallery</h1>
+<body onload="addTabFocus()">
+
+    <h1>My Interactive Photo Gallery</h1>
+
+    <p>Move your mouse or use the keyboard to explore the images.</p>
 
     <div id="image">
         Hover over an image below to display here
@@ -17,38 +22,52 @@
     <div class="gallery">
 
         <img src="image/images (1).jfif"
-             alt="Beautiful nature"
+             alt="Beautiful pink flowers in a garden"
              onmouseover="upDate(this)"
-             onmouseout="undo()">
+             onmouseleave="undo()"
+             onfocus="upDate(this)"
+             onblur="undo()">
 
         <img src="image/images (2).jfif"
-             alt="Beautiful flowers"
+             alt="Cute orange cat sitting"
              onmouseover="upDate(this)"
-             onmouseout="undo()">
+             onmouseleave="undo()"
+             onfocus="upDate(this)"
+             onblur="undo()">
 
         <img src="image/images (3).jfif"
-             alt="Beautiful beach"
+             alt="Green mountains and beautiful landscape"
              onmouseover="upDate(this)"
-             onmouseout="undo()">
+             onmouseleave="undo()"
+             onfocus="upDate(this)"
+             onblur="undo()">
 
         <img src="image/images (4).jfif"
-             alt="Beautiful mountain"
+             alt="Beautiful beach with blue ocean water"
              onmouseover="upDate(this)"
-             onmouseout="undo()">
+             onmouseleave="undo()"
+             onfocus="upDate(this)"
+             onblur="undo()">
 
         <img src="image/images (5).jfif"
-             alt="Beautiful forest"
+             alt="Orange sunset in the sky"
              onmouseover="upDate(this)"
-             onmouseout="undo()">
+             onmouseleave="undo()"
+             onfocus="upDate(this)"
+             onblur="undo()">
 
         <img src="image/images.jfif"
-             alt="Beautiful sunset"
+             alt="Modern city with tall buildings"
              onmouseover="upDate(this)"
-             onmouseout="undo()">
+             onmouseleave="undo()"
+             onfocus="upDate(this)"
+             onblur="undo()">
 
     </div>
 
-    <script src="script.js"></script>
+    <footer>
+        <p>Interactive Photo Gallery - JavaScript Project</p>
+    </footer>
 
 </body>
 </html>
